@@ -1,0 +1,31 @@
+Algoritmos e grafos  
+
+ 
+
+Como é de conhecimento geral, estrutura de dados é uma das áreas mais estudadas pela computação por ser fundamental na resolução e otimização de gargalos, gerando menor consumo de energia, melhor estruturação do código e consequentemente menor custo. Existem vários algoritmos famosos, como pilha, fila e árvores. Nesse material tratarei de um famoso algoritmo chamado grafos, que tem um papel muito importante na resolução de alguns problemas em específico. 
+
+Estrutura de grafos é uma parte da área de estudo de estrutura de dados que tem por finalidade formas diferentes de manipular dados; os grafos procuram falar de propriedades e relacionamento com objetos, no caso, dados. O grafo tem a dificuldade de modelar o problema em forma de grafos. 
+
+Um grafo é uma dupla G(V,E) em que V representa os vértices e E o conjunto de arestas. Na teoria dos grafos, repare que as arestas formam uma relação sobre o conjunto dos pares de vértices e as arestas representam relacionamentos entre os objetos.  
+
+Existem várias formas de implementação de grafos e cada uma serve para determinado tipo de problema. Alguns exemplos de grafo são simples, não simples, dirigido, não dirigido, com peso, sem peso, esparso, denso, cíclico, acíclico, incorporado, topológico, implícito, explícito, rotulado, não rotulado. 
+
+Simples e não simples grafos simples não possuem estruturas complexas como loops, arestas que ligam o vértice nele mesmo ou multirestas podemos ter várias arestas ligando dois vértices. 
+
+Dirigidos e não dirigidos: um grafo é não dirigido se existe uma aresta sem direções; um grafo é dirigido se podemos ter arestas em uma única direção. 
+
+Com peso e sem peso, um grafo com peso nas áreas para cada aresta tem um peso relacionado a ela que pode ser, por exemplo, número inteiro ou real, muito usado em casos como o problema do menor caminho. 
+
+Esparso e denso , podemos ter pares de vertices, grafos são esparsos se termos uma pequena fração de arestas sobre pares de vertice, grados densos possuem uma grande porção de ligações entre os vértices, não tem uma regra geral. 
+
+Cíclicos e acíclicos, um grafo acíclido é um grafo que não possui ciclios enquanto o cíclicos é o inverso. 
+
+Incorporado e topológico, um grafo é incorporado se seus vértices estão mapeados em posições geométricas, como em um grid; isso pode ser resolutivo em muitos problemas.  
+
+Implícito e explícitos , grafos implicitos são construindo conforme vamos criando eles, exemplos são backtraking, simulação, em outros casos, precisamos do grafo já construído para resolver problemas. 
+
+Rotulados e não rotulados se o grafo é rotulado, a cada vértice é atribuído um rótulo que o identifica de forma unica , em grafos sem rotulo não existe essa diferença. 
+
+Usando essas técnicas para resolver problemas reais que vão desde problemas biológicos, matemáticos, físicos até problemas como rede de computadores. 
+
+ 
